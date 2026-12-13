@@ -52,3 +52,4 @@ content — see each linked page for details.
 - [[varus|Varus]] — leads a treasure-hunting trio. This is a working group, not a stated family or standing affiliation, so it's not given its own heading yet.
 - [[sarah|"Sarah"]] — member of Varus's trio. Possibly [[sera-voss|Sera Voss]] (Cistern Monastery), unconfirmed, so not listed under the monastery.
 - [[dunkirk|Dunkirk]] — member of Varus's trio.
+- [[jeff|Jeff]] — once stopped at the Mercer family inn in Bellweather; died in the watchtower in Session 3. No stated family in source material.

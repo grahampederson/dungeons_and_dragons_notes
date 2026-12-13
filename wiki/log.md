@@ -252,3 +252,61 @@ kids), so it's unchanged.
   potions of healing, one went to Tav, and the transcript doesn't clearly
   say who holds the other. Who rang the tower bell with a crossbow and who
   touched the basin second are also unclear.
+
+## 2026-12-12 — Ingest
+Source: `Campaigns/the_remembered_and_forgotten/sessions/Session 3.md`
+(new, untracked; the only new/changed source since the Session 2 ingest —
+confirmed via `git status`/`git log` that only this file plus unrelated
+`.obsidian/` config changes were outstanding). Like Session 2, this file is
+a raw Fathom transcript (~6,000 lines, ~118 min) with no handwritten notes,
+though it opens with the players replaying the Fathom-generated summary of
+*Session 2* aloud before play starts — used that as a scene-setting recap,
+not as new Session 3 content. Read the full transcript in condensed form.
+
+**New NPC:** `jeff.md` — a knight who stopped at the Mercer family inn in
+Bellweather years ago, was presumed dead when the watchtower collapsed on
+him, and turned up alive (briefly) on the watchtower's bell floor before
+dying again when something in the walls tore his shadow loose. Added to
+`families.md`'s Unaffiliated bucket and to `index.md`.
+
+**New session recap:** `sessions/session-03.md`.
+
+**Updated:** all four PC entries (new "Session 3 — The Anchor" sections:
+visions, the anchor golem fight, the names wall, the children, Jeff's
+death); `the-watchtower.md` (major expansion — the anchor chamber, the
+golem, the shroud/shard, the restored main floor, the names wall, the bell
+floor, the escape); `the-missing-children.md` (children found and
+recovered through the portal; status stays **Active** — not yet out of the
+tower or back to Oakhaven); `mae-vanderbuilt.md` (her name uncrossed on the
+names wall — ties back to the still-unresolved Session 1 flag about
+Jaecron knowing her private song); `bellweather.md` (Jeff's connection to
+the family inn).
+
+**Flagged, needs a human:**
+- **Children's names, inconsistent again.** The previously-confirmed names
+  (Mira, Colin, Zeck, Frank) don't cleanly match what's said when they're
+  actually found this session — Jaecron says "Mira, Talyn, Beth, Frank" /
+  "Mira, Tallinn, Beth, Frank," the DM separately says "Mira, Colin,
+  Frank, and—". Kept the confirmed names as primary in
+  `the-missing-children.md` rather than overwrite them from a less
+  careful live read; needs a human to confirm which names the table
+  actually intends going forward.
+- **Mae Vanderbuilt's uncrossed name.** Strong implication she isn't
+  (straightforwardly) dead, or that the names wall reflects something
+  other than death — timeline manipulation was explicitly discussed at
+  the table. Not asserted as fact anywhere; flagged on both
+  `mae-vanderbuilt.md` and `the-watchtower.md`.
+- **The shadow-thing in the walls.** Killed Jeff by severing his shadow,
+  chased the party back to the basin. No name, no clear nature — left
+  unpaged (same treatment as Rune Thing™ previously) and only described
+  in `the-watchtower.md`'s Details. Revisit if it reappears or gets named.
+- **The anchor golem/"anchor" itself.** What the anchor is actually
+  anchoring, and why personal-past mementos satisfy it, is still unclear.
+  No separate page created (treated like the Session 1 dire wolves — a
+  dungeon encounter, not a persisting character), but flagged as an open
+  thread on `the-watchtower.md`.
+- **The stairs collapsing behind the party** on the way out may mean the
+  basin route is now closed. Not resolved in session; flagged on
+  `the-watchtower.md`.
+- **The new shard** Tav mounted on a staff has no established nature or
+  mechanics yet — flagged on `tavian-runewick.md`.

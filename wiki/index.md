@@ -40,6 +40,7 @@ etc.) see [[families]] rather than this flat list.
 - [[varus]] — Leader of a treasure-hunting trio after the watchtower's rumored treasure.
 - [[sarah]] — Hot-headed treasure hunter (name spelling unsettled); possibly Sera Voss, unconfirmed.
 - [[dunkirk]] — Big, silent treasure hunter; broke a wagon wheel in Oakhaven over the watchtower.
+- [[jeff]] — Knight who stopped at Rowan's family inn years ago; found alive in the watchtower in Session 3, then died there.
 
 ## Places
 - [[bellweather]] — Crossroads town; Rowan Mercer's hometown, home to the Mercer family inn.
@@ -47,7 +48,7 @@ etc.) see [[families]] rather than this flat list.
 - [[the-watchtower]] — Ancient tower on a cliff over Oakhaven that townsfolk deny exists; hidden basement holds a portal-like basin.
 
 ## Quests
-- [[the-missing-children]] — **Active.** Find four missing children (Mira, Colin, Zeck, Frank) from Oakhaven; trail followed to the watchtower; party went through a portal-like basin in its basement; children not yet located.
+- [[the-missing-children]] — **Active.** Find four missing children (Mira, Colin, Zeck, Frank) from Oakhaven; found alive beyond the watchtower's basin portal in Session 3 and brought back through, but not yet out of the tower or home to Oakhaven.
 - [[the-crooked-painting]] — **On Hold.** Unresolved mystery: a painting at the Hearth and Hollow that re-crooks itself.
 
 ## Sessions
@@ -55,3 +56,4 @@ Terse, skimmable recaps — one per session — so you can review what
 happened without rereading the full session note or transcript.
 - [[session-01|Session 1 — Oakhaven]] — the party converges on Oakhaven, meets each other, and takes the missing-children job.
 - [[session-02|Session 2 — The Watchtower]] — river camp detour, time weirdness, the watchtower, and into the basin portal.
+- [[session-03|Session 3 — The Anchor]] — visions of the past, the anchor golem, the children found, and Jeff's death.

@@ -1,7 +1,7 @@
 # Naia Stillwater
 
-**Last updated:** 2026-11-01
-**Source(s):** My backstory hurts - Graham.md, Naia Stillwater.md, Session 1.md, Session 2.md
+**Last updated:** 2026-12-12
+**Source(s):** My backstory hurts - Graham.md, Naia Stillwater.md, Session 1.md, Session 2.md, Session 3.md
 
 ## Summary
 Naia Stillwater, known as "The Leak," is a Water Genasi Monk with a unique backstory and a strong sense of duty. Raised in the Cistern Monastery, she learned to control water through rigorous training. After a traumatic event during a storm, she left the monastery to seek answers about her parents' fate. Naia is driven by a desire to understand the past and prove her belief in the power of discipline.
@@ -31,6 +31,13 @@ At the Hearth and Hollow, true to form, she couldn't leave a leaking window alon
 - At [[the-watchtower|the watchtower]] she had an unexplained "something seems familiar" feeling about the treasure hunters (see [[sarah|"Sarah"]]). She waited below with them before climbing up.
 - In the basement, used Shape Water to freeze the basin's upward-dripping water (it formed an upward icicle, then dispersed). She reached for the shiny object inside and was **pulled into the basin**. Session ended with the party following her.
 
+## Session 3 — The Anchor
+- **Vision:** passing through the basin, she saw her monastery again — but flooding *upward* toward the ceiling instead of down, with handwriting under the water that confirmed it was genuinely the Cistern Monastery, not a copy. The vision ended with the water rising over her, about to drown her. She noted this was old trauma showing up somewhere with "no business being" there.
+- Landed a critical hit (24, 9 damage) on the anchor golem; later took a hit from its ground-slam and failed the Dex save.
+- Gave half a potion of healing to [[tavian-runewick|Tav]] after the golem knocked him unconscious.
+- Upstairs, found her own parents' names on the tower's names wall — crossed out. See [[the-watchtower|The Watchtower]].
+- Carried one of the rescued children (Colin, per the party's assignment) back through the basin.
+
 ## Related
 - [[coen-ashgrove|Coen Ashgrove]] — Naia's closest friend and fellow initiate at the Cistern Monastery.
 - [[master-ithren|Master Ithren]] — Naia's mentor and the monk who found and raised her at the Cistern Monastery.
@@ -42,7 +49,8 @@ At the Hearth and Hollow, true to form, she couldn't leave a leaking window alon
 - [[the-watchtower|The Watchtower]] — pulled into the basin portal in its basement (Session 2).
 - [[seamus|Seamus]], [[linus|Linus]] — robbed their river camp (Session 2).
 - [[sarah|"Sarah"]] — felt an unexplained familiarity toward her (Session 2; possible link to Sera Voss, unconfirmed).
-- [[session-02|Session 2]] — recap.
+- [[the-watchtower|The Watchtower]] — found her parents' names, crossed out, on the names wall (Session 3).
+- [[session-02|Session 2]], [[session-03|Session 3]] — recaps.
 
 ## Art Reference
 **Generated:** 2026-10-15 — Stable Diffusion prompt, not campaign source material. Hair/eyes/height are unspecified in source (confirmed blank on the character sheet) and left open below rather than invented; pick and lock in a choice if one gets decided at the table.

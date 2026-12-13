@@ -1,7 +1,7 @@
 # Rowan Mercer
 
-**Last updated:** 2026-11-01
-**Source(s):** Rowan Mercer.md, Session 1.md, Session 2.md
+**Last updated:** 2026-12-12
+**Source(s):** Rowan Mercer.md, Session 1.md, Session 2.md, Session 3.md
 
 ## Summary
 Rowan Mercer is a 27-year-old human Fighter, concept "The Collector" — an adventurous, easygoing young man who grew up at his family's inn in [[bellweather|Bellweather]] and left to go experience the kinds of stories he spent his childhood hearing from travelers. His core belief: *nobody does anything great alone.*
@@ -28,6 +28,14 @@ At the Hearth and Hollow: beat [[brennick|Brennick]], a dwarf mercenary, 2-1 in 
 - Floated the theory that only certain people perceive the area's changes, since [[naia-stillwater|Naia]] saw the river run backward and the campers didn't. He also suspected the crows were the same crow coming back.
 - At [[the-watchtower|the watchtower]]: introduced himself to the treasure hunters and persuaded them (20) to help. Carried [[jaecron-daughtry|Jaecron]] up the hill, threw a grappling hook, and climbed the outside of the tower with Tav's crampons. He slipped once and took 2 damage, then made the top and roped the others up.
 
+## Session 3 — The Anchor
+- **Vision:** in his parents' inn, walked down a hallway and was approached by a figure in a black hood whose face he couldn't see; it said "some things remain, even when the world forgets," then vanished.
+- Chopped off one of the anchor golem's hands early in the fight; later used his greatsword's Graze ability to deal damage even on a miss.
+- Nat-20'd a Strength check trying to lift a boulder from the chamber's rock pile — then fumbled the actual lift (farted, dropped it). Found nothing of note in the pile.
+- Took a healing potion split with [[tavian-runewick|Tav]] after the fight.
+- On the bell floor, recognized [[jeff|Jeff]] — a knight who'd stopped at the Mercer family inn in [[bellweather|Bellweather]] years ago and never returned from this tower — once Jeff produced a small flower-shaped ornament he'd once given Rowan. Jeff died shortly after.
+- Led the party's retreat back to the basin with the rescued children and carried one (Frank) through himself.
+
 ## Related
 - [[bellweather|Bellweather]] — hometown; grew up at his parents' inn there, still feels like home.
 - [[mara-mercer|Mara Mercer]] — mother; the person he's closest to and can always go home to. (Father Edric Mercer co-owns the inn but has no individual characterization in source material yet.)
@@ -42,7 +50,8 @@ At the Hearth and Hollow: beat [[brennick|Brennick]], a dwarf mercenary, 2-1 in 
 - [[naia-stillwater|Naia]], [[tavian-runewick|Tav]] — fellow party members, met in Session 1.
 - [[the-watchtower|The Watchtower]] — climbed it to get the party in (Session 2).
 - [[varus|Varus]] — persuaded his trio to help (Session 2).
-- [[session-02|Session 2]] — recap.
+- [[jeff|Jeff]] — recognized him from Bellweather; watched him die on the watchtower's bell floor (Session 3).
+- [[session-02|Session 2]], [[session-03|Session 3]] — recaps.
 
 ## Art Reference
 **Generated:** 2026-10-15 — Stable Diffusion prompt, not campaign source material. Unlike the other PCs, source material here actually gives physical detail (build, hair, stubble, exact gear), so this prompt is more concrete rather than open-ended.

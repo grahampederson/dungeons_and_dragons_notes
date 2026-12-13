@@ -1,7 +1,7 @@
 # Tavian “Tav” Runewick
 
-**Last updated:** 2026-11-01
-**Source(s):** Tavian_Runewick.md, Session 1.md, Session 2.md
+**Last updated:** 2026-12-12
+**Source(s):** Tavian_Runewick.md, Session 1.md, Session 2.md, Session 3.md
 
 ## Summary
 Tavian Runewick is a rock gnome artificer and repairman from a respected lineage of wizard families. He switched from the traditional arcane track to the School of Applied Thaumaturgy and Mechanica due to his interest in practical applications of magic. Tav is known for his curiosity, experimentation, and engineering skills, often fixing ancient mechanisms and salvaging ruins. He encounters divine objects and artifacts, which he attempts to understand and improve.
@@ -35,18 +35,26 @@ At the Hearth and Hollow: tinkered with a bright light-emitting device at the ba
 - **Rune Thing™ (first in-play activity):** in the [[the-watchtower|watchtower]], he found a metal piece whose marking matches the script on his Rune Thing™ (Investigation 24). The Rune Thing™ then pulsed, faster near a corner stone carrying a matching symbol. Touching the two together turned the pulse to a solid glow and opened a hidden stairway to the basement basin. He was openly annoyed that the divine entity "couldn't just say it."
 - **Loot/other:** received one of the two potions of healing. Promised [[jaecron-daughtry|Jaecron]] an instrument from his cart back in town. Mechanics noted by the player: currently has Enhanced Weapon/Armor-style infusions (+1 sword, +1 armor) to hand out, and his level-3 subclass is undecided (Artillerist under consideration).
 
+## Session 3 — The Anchor
+- **Vision:** saw himself sitting on a bench, working on a device, before his Rune Thing™ appeared with its symbols shifting and a whisper: "it will eventually find its way" / "it was always going to make it there."
+- Investigation (18) on the anchor chamber's runes: same script as his Rune Thing™, but unreadable; could only confirm they share an alphabet.
+- Activating the Rune Thing™ near the lit runes is what triggered the anchor golem's first appearance. Knocked unconscious by its ground-slam; his journal fell open to his mentor Edric's inscription, "a broken world is not a forgotten world" — reading it aloud (by [[jaecron-daughtry|Jaecron]], after Tav went down) is what finally stood the golem down for good.
+- After Jaecron threw the Rune Thing™ into the room's black shroud, it ended up sitting in the basin; Tav retrieved it. He also picked up the glowing shard left behind and mounted it on a spear from the tower's armory, making an improvised staff.
+- Carried one of the rescued children (Mira) back through the basin.
+
 ## Related
 - [[elira-runewick|Elira Runewick]] — Tav's older sister and a practicing wizard.
 - [[mirabel-runewick|Professor Mirabel Runewick]] — Tav's mother and a practicing wizard.
 - [[corvin-drell|Professor Corvin Drell]] — Tav's former professor and a cautious scholar.
-- Rune Thing™ — the ancient divine object/mechanism Tav fixed. No page yet: the source material explicitly leaves it undefined ("please make it whatever fits the campaign"), so a wiki entry would have to invent details not yet decided. Revisit once the DM/table settles what it actually is. *(Session 2: it now has observed in-play behavior. It pulses near matching symbols and opened the watchtower basement; see Session 2 above. Still unpaged because its nature remains undefined.)*
+- Rune Thing™ — the ancient divine object/mechanism Tav fixed. No page yet: the source material explicitly leaves it undefined ("please make it whatever fits the campaign"), so a wiki entry would have to invent details not yet decided. Revisit once the DM/table settles what it actually is. *(Session 2: it now has observed in-play behavior. It pulses near matching symbols and opened the watchtower basement; see Session 2 above. Session 3: it triggered the anchor golem, got thrown into the room's shroud, and turned up sitting in the basin afterward — see Session 3 below and [[the-watchtower|The Watchtower]]. Still unpaged because its nature remains undefined.)*
+- **New shard (Session 3):** a small, dark metallic-blue gem that appeared where the room's black shroud had been after the Rune Thing™ was thrown into it. Mounted on an improvised staff. Nature unknown.
 - [[oakhaven|Oakhaven]] — current location; party converged here in Session 1.
 - [[grey-pilgrim|The Grey Pilgrim]] — the lead that brought him to Oakhaven, via his mentor.
 - [[the-missing-children|The Missing Children]] — active quest he's working on with the party.
 - [[naia-stillwater|Naia]], [[jaecron-daughtry|Jaecron]], [[rowan-mercer|Rowan]] — fellow party members, met in Session 1.
 - [[the-watchtower|The Watchtower]] — his Rune Thing™ opened its hidden basement (Session 2).
 - [[linus|Linus]], [[seamus|Seamus]] — fixed their map; stink-bombed Seamus (Session 2).
-- [[session-02|Session 2]] — recap.
+- [[session-02|Session 2]], [[session-03|Session 3]] — recaps.
 
 ## Art Reference
 **Generated:** 2026-10-15 — Stable Diffusion prompt, not campaign source material. Hair/eye/skin color are unspecified in source and left open below.
